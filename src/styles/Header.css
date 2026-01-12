@@ -1,0 +1,40 @@
+.header{
+  padding: 5px 40px;
+}
+.header-navbar {
+  background: linear-gradient(to left, rgba(243,156,18,0.05), #fff);
+  transition: background 0.3s ease, box-shadow 0.3s ease;
+  margin:0;
+  padding: 0;
+}
+
+.header-navbar.scrolled {
+  background: #fff !important;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+.navLink {
+  font-size: var(--font-sm);
+  font-weight: 500;
+  transition: 0.3s ease;
+  cursor: pointer;
+  padding: 5px 15px;
+  color: black;
+  text-decoration: none;
+}
+
+.navLink:hover {
+  color: var(--primary-color);
+}
+
+.activeLink {
+  color: var(--primary-color);
+  border-bottom: 2px solid var(--primary-color);
+}
+
+
+@media (max-width: 768px) {
+  .headerLogo{
+    height:55px;
+    width:auto;
+  }
+}

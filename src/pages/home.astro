@@ -1,0 +1,12 @@
+---
+import MainLayout from "../pages/MainLayout.astro";
+import HeroSection from "../sections/Home/Hero.jsx";
+---
+
+<MainLayout
+  scrollTo="hero"
+  title="Home - IMax Laser"
+  description="Get in touch with IMax Laser for precision laser cutting and fabrication services."
+>
+  <HeroSection id="hero" client:load />
+</MainLayout>

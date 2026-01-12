@@ -1,0 +1,18 @@
+---
+import MainLayout from "./MainLayout.astro";
+import GalleryPage from "../components/Gallery/GalleryPage";
+import "../index.css";
+import "bootstrap/dist/css/bootstrap.min.css";
+---
+
+<MainLayout
+  title="Gallery - IMax Laser"
+  description="Explore our complete gallery"
+  keywords={[
+    "Laser cutting Chennai projects",
+    "CNC bending gallery",
+    "Metal fabrication gallery",
+  ]}
+>
+  <GalleryPage client:load />
+</MainLayout>

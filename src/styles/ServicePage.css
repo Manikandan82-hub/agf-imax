@@ -1,0 +1,149 @@
+.service-page{
+    padding: 40px 60px;
+}
+.service-page-wrapper {
+  display: flex;
+  align-items: flex-start; /* top align */
+}
+
+/* Sidebar fixed width and always visible */
+.sidebar {
+  width: 350px; /* fixed width */
+  background: var(--bg-color);
+  position: relative; /* stays in place */
+  text-align: right;
+}
+
+/* Content takes remaining width */
+.content {
+  flex: 1;
+  padding-left: 50px;
+  padding-top: 20px;
+}
+.service-img{
+    height: 300px;
+    width: 300px;
+}
+.page-heading {
+    font-size: var(--font-l);
+    color: var(--accent-color);
+}
+.page-content{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+}
+.page-btn{
+    background-color: var(--secondary-color);
+    margin-top: 20px;
+    outline: none;
+    border: none;
+    padding: 10px 25px;
+}
+
+.page-btn:hover {
+  background: var(--secondary-color);
+  color: #fff;
+  transform: translateY(-2px);
+}
+.sidebar-title {
+  font-size: 14px;
+  font-weight: 700;
+  color: black;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+  background-color: rgba(0, 0, 0, 0.1);
+  padding: 15px 10px;
+}
+
+.service-list .list-group-item {
+  font-size: 14px;
+  cursor: pointer;
+  border: none;
+}
+
+.service-list .list-group-item.active {
+  background-color: var(--primary-color); /* only background */
+  font-weight: 600; /* optional */
+  color: white; /* keep text color same as normal */
+}
+
+.contact-info p {
+  font-size: 13px;
+  margin-bottom: 10px;
+  color: #444;
+}
+
+.service-title {
+  font-weight: 700;
+}
+
+.features-list {
+  list-style: none;
+  padding-left: 0;
+}
+
+.features-list li {
+  margin-bottom: 8px;
+  font-size: 14px;
+  color: #333;
+}
+
+.features-list svg {
+  color: var(--secondary-color);
+  margin-right: 8px;
+}
+
+/* Optional: ensure right column grows and scrolls normally */
+.content {
+  max-width: 100%;
+}
+
+/* Medium devices (tablets) */
+@media (max-width: 992px) {
+  .service-page-wrapper {
+    flex-direction: column;
+  }
+  .sidebar {
+    width: 100%;
+    text-align: left;
+    margin-bottom: 20px;
+  }
+  .content {
+    padding-left: 0;
+  }
+  .service-img {
+    width: 100%;
+    height: auto;
+  }
+}
+
+/* Small devices (phones) */
+
+@media (max-width: 768px) {
+    .service-page{
+    padding: 20px 15px;
+}
+  .page-heading {
+    font-size: var(--font-m);
+  }
+  .sidebar-title {
+    font-size: 12px;
+    padding: 10px;
+  }
+  .features-list li {
+    font-size: 13px;
+  }
+  .page-btn {
+    padding: 8px 20px;
+    font-size: 13px;
+  }
+  .sidebar{
+    width: 100%;
+  }
+  .service-img{
+    height: 200px;
+    width: 200px;
+  }
+}

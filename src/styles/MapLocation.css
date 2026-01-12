@@ -1,0 +1,11 @@
+.mapParent{
+    height: 450px;
+    padding: 20px 80px; 
+    background-color: var(--bg-color);
+}
+
+@media (max-width: 768px) {
+    .mapParent{
+        padding: 20px 20px;
+    }
+}

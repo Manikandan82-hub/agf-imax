@@ -1,0 +1,28 @@
+---
+import MachineDetails from "../../components/Machine/MachineDetails";
+import { machinesData } from "../../data/machinesData";
+import MainLayout from "../MainLayout.astro";
+import "../../index.css";
+
+// Generate all paths at build time
+export async function getStaticPaths() {
+  return machinesData.map((machine) => ({
+    params: { id: machine.id.toString() },
+    props: { machine }, // Pass machine data as props
+  }));
+}
+
+const { machine } = Astro.props;
+---
+
+<MainLayout
+  title={`${machine.name} - IMax Laser`}
+  description={machine.description}
+  keywords={[
+    machine.title,
+    "Laser cutting Chennai",
+    "Metal fabrication Chennai",
+  ]}
+>
+  <MachineDetails machine={machine} client:load />
+</MainLayout>

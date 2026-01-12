@@ -1,0 +1,50 @@
+---
+import Header from "../components/Header/Header.jsx";
+import Footer from "../components/Footer/Footer.jsx";
+import FloatingContacts from "../components/Floating/FloatingPhone";
+import "bootstrap/dist/css/bootstrap.min.css";
+---
+
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      sizes="32x32"
+      href="/assets/imaxlogo.svg"
+    />
+    <link rel="alternate icon" href="/assets/imaxlogo.png" />
+    <title>{Astro.props.title ? Astro.props.title : "IMax Laser"}</title>
+    <meta
+      name="description"
+      content={Astro.props.description ?? "Welcome to IMax Laser"}
+    />
+    <meta
+      name="keywords"
+      content={Astro.props.keywords?.join(", ") ??
+        "Laser cutting Chennai, Metal fabrication Chennai"}
+    />
+  </head>
+  <body>
+    <Header client:load />
+
+    <main id="main-content">
+      <slot />
+    </main>
+
+    <Footer client:load />
+
+    <!-- Floating phone button -->
+    <FloatingContacts client:load />
+  </body>
+</html>

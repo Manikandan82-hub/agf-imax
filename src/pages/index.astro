@@ -1,0 +1,144 @@
+---
+// index.astro
+import MainLayout from "./MainLayout.astro";
+import HeroSection from "../sections/Home/Hero.jsx";
+import About from "../components/About/About.jsx";
+import Services from "../components/Services/Services.jsx";
+import IndustriesSection from "../components/Services/WeServe.jsx";
+import Machines from "../components/Machine/Machine.jsx";
+import GallerySection from "../components/Gallery/Gallery.jsx";
+import Testimonials from "../components/Testimonials/Testimonials.jsx";
+import Careers from "../components/Careers/Careers.jsx";
+import ContactForm from "../components/Contact/Contact.jsx";
+import MapLocation from "../components/Floating/MapLocation.jsx";
+import SEOUpdater from "../components/SEOUpdater.jsx";
+import "../index.css";
+import "bootstrap/dist/css/bootstrap.min.css";
+---
+
+<MainLayout
+  title="Home - IMax Laser"
+  description="Welcome to IMax Laser"
+  keywords={[
+    "Imax Laser Chennai",
+    "Laser cutting services Chennai",
+    "Metal fabrication Chennai",
+  ]}
+>
+  <SEOUpdater
+    client:load
+    sections={[
+      {
+        id: "hero",
+        title: "Home - IMax Laser",
+        description: "Welcome to IMax Laser homepage",
+        keywords: [
+          "Imax Laser Chennai",
+          "Laser cutting services Chennai",
+          "Metal fabrication Chennai",
+          "Aluminium sheet laser cutting cost Chennai",
+          "CNC bending services Chennai",
+        ],
+      },
+      {
+        id: "about",
+        title: "About - IMax Laser",
+        description: "Welcome to IMax Laser homepage",
+        keywords: [
+          "Imax Laser Chennai",
+          "Laser cutting services Chennai",
+          "Metal fabrication Chennai",
+          "Aluminium sheet laser cutting cost Chennai",
+          "CNC bending services Chennai",
+        ],
+      },
+      {
+        id: "services",
+        title: "Services - IMax Laser",
+        description: "Explore professional laser cutting services",
+        keywords: [
+          "Laser cutting Ambattur Industrial Estate",
+          "Aluminium and brass laser cutting company near Ambattur Industrial Estate",
+          "Ambattur Industrial laser cutting companies",
+          "Stainless steel laser cutting",
+          "CNC bending services near Ambattur",
+        ],
+      },
+      {
+        id: "industries",
+        title: "Industries We Serve - IMax Laser",
+        description:
+          "Industries we serve with laser cutting, CNC bending, and sheet metal fabrication – automotive, construction, electrical, signage, furniture, aerospace, and more.",
+        keywords: [
+          "Automotive sheet metal fabrication Chennai",
+          "Construction steel fabrication Ambattur",
+          "Electrical enclosure fabrication Chennai",
+          "Signage metal cutting services",
+          "Custom furniture metal fabrication Chennai",
+          "Aerospace precision sheet metal India",
+          "Marine and shipping metal works Chennai",
+          "Renewable energy sheet metal mounts",
+        ],
+      },
+      {
+        id: "machine",
+        title: "Machineries - IMax Laser",
+        description: "Explore our laser cutting Machineries",
+        keywords: [
+          "Laser cutting Chennai projects",
+          "Metal fabrication gallery",
+          "Precision cutting gallery",
+          "CNC bending gallery",
+          "Sheet metal projects",
+        ],
+      },
+      {
+        id: "gallery",
+        title: "Gallery - IMax Laser",
+        description: "Explore our laser cutting projects",
+        keywords: [
+          "Laser cutting Chennai projects",
+          "Metal fabrication gallery",
+          "Precision cutting gallery",
+          "CNC bending gallery",
+          "Sheet metal projects",
+        ],
+      },
+      {
+        id: "careers",
+        title: "Careers - IMax Laser",
+        description: "Join our team at IMax Laser",
+        keywords: [
+          "2D AutoCAD drawing",
+          "3D AutoCAD drawing",
+          "AutoCAD mechanical drawing",
+          "CAD/CAM design solutions",
+          "Precision laser cutting services India",
+        ],
+      },
+      {
+        id: "contact",
+        title: "Contact - IMax Laser",
+        description: "Get in touch with IMax Laser",
+        keywords: [
+          "Imax Laser Chennai",
+          "Laser cutting services Chennai",
+          "Metal fabrication Chennai",
+          "Stainless steel laser cutting",
+          "CNC bending services Chennai",
+        ],
+      },
+    ]}
+  />
+
+  <HeroSection id="hero" client:load />
+  <About client:load id="about" />
+  <Services id="services" client:load />
+  <IndustriesSection id="industries" client:load />
+  <Testimonials client:visible />
+  <GallerySection id="gallery" client:load limit={3} />
+  <Machines id="machine" client:visible />
+  <Careers id="careers" client:load />
+  <ContactForm id="contact" client:load />
+  <MapLocation />
+</MainLayout>

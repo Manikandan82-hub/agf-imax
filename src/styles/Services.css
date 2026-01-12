@@ -1,0 +1,33 @@
+
+.service-card {
+  border-radius: 12px;
+  transition: transform 0.3s, box-shadow 0.3s;
+  padding: 1.5rem 1rem;
+  border: none !important;
+  outline: none !important;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1) !important;
+}
+
+.service-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.18);
+}
+
+.service-icon {
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
+}
+
+
+@media (max-width: 768px) {
+  .service-card{
+  padding: 0.3rem;
+  max-width: 300px;
+  }
+  .serviceCardParent{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+}

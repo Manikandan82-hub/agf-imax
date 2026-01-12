@@ -1,0 +1,183 @@
+.contact-wrapper {
+  background: #f0f4f8;
+  padding: 2rem 2rem;
+}
+.contact-container {
+  display: flex;
+  gap: 2rem;
+  padding: 2rem;
+  align-items: center;
+  border-radius: 16px;
+}
+.why-choose-us {
+  flex: 1;
+  padding: 5.1rem 2rem;
+  background: var(--secondary-color);
+  border-radius: 16px 0 0 16px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+.why-choose-us h2 {
+  font-size: var(--font-l);
+  color: ghostwhite;
+  margin-bottom: 1.5rem;
+  text-align: left;
+}
+.choose-block {
+  margin-bottom: 1.5rem;
+}
+.choose-block h3 {
+  font-size: var(--font-m);
+  font-weight: bold;
+  color:ghostwhite;
+  margin-bottom: 0.5rem;
+}
+.choose-block p,
+.choose-block ul {
+  font-size: var(--font-p);
+  line-height: 1.6;
+  color:ghostwhite;
+}
+.about{
+  color:ghostwhite;
+}
+.choose-block ul {
+  padding-left: 1.2rem;
+  list-style-type: disc;
+}
+.form {
+  flex: 1;
+  padding: 1rem;
+  border-radius: 16px;
+}
+.form-title {
+  font-size: var(--font-h);
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 1.5rem;
+  color: var(--secondary-color);
+}
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+  padding: 0.4rem 1rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: var(--font-p);
+  outline: none;
+  transition: border-color 0.3s;
+  width: 100%;
+}
+.contact-form input::placeholder,
+.contact-form select::placeholder,
+.contact-form textarea::placeholder {
+  font-size: 0.85rem;   /* smaller than 1rem */
+  color: #888;          /* optional: lighter color */
+}
+.contact-form select {
+  font-size: 0.9rem;   /* default 1rem -> smaller */
+  padding: 0.4rem 0.8rem; /* match reduced height */
+   color: #888; 
+}
+.contact-form input:focus,
+.contact-form select:focus,
+.contact-form textarea:focus {
+  border-color: #00627d;
+}
+textarea {
+  resize: none;
+}
+.submit-btn {
+  background: var(--primary-color);
+  color: #fff;
+  padding: 0.5rem;
+  border: none;
+  border-radius: 8px;
+  font-size: var(--font-p);
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+.submit-btn:hover {
+  background: var(--secondary-color);
+}
+
+.contact-container input:focus,
+.contact-container select:focus,
+.contact-container textarea:focus,
+.contact-container input[type="file"]:focus {
+    outline: none;
+    box-shadow: none;
+    border-color: #ccc;
+}
+.contact-container input::placeholder,
+.contact-container textarea::placeholder {
+    font-size: var(--font-small);
+    color: #333;
+}
+
+.contact-container select {
+    font-size: var(--font-small);
+    color: #333;
+}
+
+.contact-container select option:first-child {
+    font-size: var(--font-small);
+    color: #333;
+}
+
+.contact-container input[type="file"]::file-selector-button {
+    font-size: var(--font-small);
+    color: #333; 
+}
+
+
+@media (max-width: 992px) and (min-width: 768px) {
+  .contact-container {
+    flex-direction: column;
+    gap: 2rem;
+  }
+  .form,
+  .why-choose-us {
+    width: 100%;             
+    max-width: 100%;
+    border-radius: 12px;  
+  }
+  .why-choose-us {
+    padding: 3rem 2rem;       
+  }
+}
+
+@media (max-width: 767px) {
+  .contact-container {
+    flex-direction: column;
+    gap: 1.5rem;
+    padding: 0rem;          
+  }
+  .contact-wrapper {
+  background: #f0f4f8; 
+  padding: 4rem 0.2rem;   
+}
+  .form,
+  .why-choose-us {
+    width: 100%;
+    max-width: 100%;
+    border-radius: 10px;
+  }
+  .why-choose-us {
+    padding: 2rem 1rem;   
+  }
+  .form-row {
+    grid-template-columns: 1fr;  
+  }
+}
+

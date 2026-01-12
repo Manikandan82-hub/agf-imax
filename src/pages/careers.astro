@@ -1,0 +1,20 @@
+---
+import MainLayout from "../pages/MainLayout.astro";
+import CareersPage from "../components/Careers/CareersPage";
+import "../index.css";
+import "bootstrap/dist/css/bootstrap.min.css";
+---
+
+<MainLayout
+  title="Careers - IMax Laser"
+  description="Join our team at IMax Laser"
+  keywords={[
+    "2D AutoCAD drawing",
+    "3D AutoCAD drawing",
+    "AutoCAD mechanical drawing",
+    "CAD/CAM design solutions",
+    "Precision laser cutting services India",
+  ]}
+>
+  <CareersPage client:load />
+</MainLayout>

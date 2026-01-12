@@ -1,0 +1,104 @@
+/* Services.css */
+
+/* Section Container */
+.services-section {
+  background-color: #f9f9f9;
+  padding: 60px 20px;
+  height: 100%;
+}
+
+/* Section Heading */
+.services-heading {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #222;
+  margin-bottom: 10px;
+  letter-spacing: 0.5px;
+}
+
+.heading-underline {
+  width: 80px;
+  height: 4px;
+  background-color: #ff4c60; /* Accent color */
+  margin: 0 auto;
+  border-radius: 2px;
+  margin-bottom: 40px;
+}
+/* Swiper Card */
+.industry-card {
+  background-color: #fff;
+  border-radius: 12px;
+  padding: 5px 15px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease-in-out;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content:center;
+  text-align: center;
+  height: 280px;
+}
+
+.industry-card img {
+  margin-bottom: 15px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.industry-card h3 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.industry-card p {
+  font-size: 0.95rem;
+  color: #555;
+  line-height: 1.5;
+}
+
+/* Hover Effect */
+.industry-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+}
+
+/* Swiper Pagination */
+.swiper-pagination-bullet {
+  background: var(--primary-color);
+  opacity: 0.7;
+}
+
+.swiper-pagination-bullet-active {
+  opacity: 1;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+  .services-heading {
+    font-size: 2rem;
+  }
+  .industry-card {
+  padding: 0.3rem;
+  max-width: 300px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content:center;
+  text-align: center;
+  height: auto;
+}  
+.weserve-card{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+  .industry-card h3 {
+    font-size: 1.1rem;
+  }
+  
+  .industry-card p {
+    font-size: 0.9rem;
+  }
+}

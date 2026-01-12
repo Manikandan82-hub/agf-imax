@@ -1,0 +1,15 @@
+.icon {
+  width: 32px !important;
+  height: 32px !important;
+  object-fit: contain;
+}
+.twitter{
+  width: 24px !important;
+  height: 24px !important;
+  object-fit: contain;
+}
+.linkedin{
+  width: 27px !important;
+  height: 27px !important;
+  object-fit: contain;
+}
